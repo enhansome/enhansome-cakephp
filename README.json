@@ -19,7 +19,7 @@
             "open_issues": 67,
             "owner": "bayandin",
             "repo": "awesome-awesomeness",
-            "stars": 33811,
+            "stars": 33814,
             "topics": []
           },
           "first_seen": "2026-08-28T20:59:01.216Z"
@@ -40,7 +40,7 @@
             "open_issues": 93,
             "owner": "ziadoz",
             "repo": "awesome-php",
-            "stars": 32816,
+            "stars": 32818,
             "topics": [
               "awesome",
               "awesome-lists",
@@ -1528,7 +1528,7 @@
                 "open_issues": 3,
                 "owner": "cakephp",
                 "repo": "chronos",
-                "stars": 1360,
+                "stars": 1361,
                 "topics": [
                   "calendar-dates",
                   "datetime-objects",
@@ -1605,7 +1605,7 @@
                 "id": 1431106084,
                 "language": "PHP",
                 "license": "MIT",
-                "last_commit": "2026-11-28T16:44:32Z",
+                "last_commit": "2026-11-29T14:59:00Z",
                 "open_issues": 3,
                 "owner": "markup-carve",
                 "repo": "cakephp-carve",
@@ -1664,7 +1664,7 @@
                 "id": 16732471,
                 "language": "PHP",
                 "license": "MIT",
-                "last_commit": "2026-11-09T19:53:44Z",
+                "last_commit": "2026-11-29T11:50:16Z",
                 "open_issues": 0,
                 "owner": "cakephp",
                 "repo": "upgrade",
@@ -3468,7 +3468,7 @@
                 "id": 245700994,
                 "language": "PHP",
                 "license": "MIT",
-                "last_commit": "2026-11-26T19:35:39Z",
+                "last_commit": "2026-11-28T19:41:49Z",
                 "open_issues": 3,
                 "owner": "cakephp",
                 "repo": "twig-view",
@@ -4159,7 +4159,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T17:49:06.243Z",
+    "last_updated": "2026-11-29T18:18:40.057Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of amazingly awesome CakePHP plugins, resources and shiny things. ",
@@ -4171,7 +4171,7 @@
       "open_issues": 9,
       "owner": "FriendsOfCake",
       "repo": "awesome-cakephp",
-      "stars": 935,
+      "stars": 936,
       "topics": [
         "awesome",
         "awesome-list"
