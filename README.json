@@ -19,7 +19,7 @@
             "open_issues": 66,
             "owner": "bayandin",
             "repo": "awesome-awesomeness",
-            "stars": 33857,
+            "stars": 33856,
             "topics": []
           },
           "first_seen": "2026-08-28T20:59:01.216Z"
@@ -37,10 +37,10 @@
             "language": null,
             "license": "WTFPL",
             "last_commit": "2026-10-30T20:46:41Z",
-            "open_issues": 106,
+            "open_issues": 107,
             "owner": "ziadoz",
             "repo": "awesome-php",
-            "stars": 32850,
+            "stars": 32854,
             "topics": [
               "awesome",
               "awesome-lists",
@@ -1006,8 +1006,8 @@
                 "id": 555414023,
                 "language": "PHP",
                 "license": "MIT",
-                "last_commit": "2026-11-16T17:20:11Z",
-                "open_issues": 1,
+                "last_commit": "2027-01-01T21:14:02Z",
+                "open_issues": 2,
                 "owner": "LordSimal",
                 "repo": "cakephp-sentry",
                 "stars": 12,
@@ -1483,7 +1483,7 @@
                 "open_issues": 132,
                 "owner": "rocketeers",
                 "repo": "rocketeer",
-                "stars": 2620,
+                "stars": 2619,
                 "topics": [
                   "deployment",
                   "php"
@@ -1507,7 +1507,7 @@
                 "open_issues": 2,
                 "owner": "composer",
                 "repo": "installers",
-                "stars": 1442,
+                "stars": 1441,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:59:01.216Z"
@@ -1528,7 +1528,7 @@
                 "open_issues": 7,
                 "owner": "cakephp",
                 "repo": "chronos",
-                "stars": 1362,
+                "stars": 1361,
                 "topics": [
                   "calendar-dates",
                   "datetime-objects",
@@ -1605,7 +1605,7 @@
                 "id": 1431106084,
                 "language": "PHP",
                 "license": "MIT",
-                "last_commit": "2026-12-30T23:15:16Z",
+                "last_commit": "2027-01-02T10:50:22Z",
                 "open_issues": 0,
                 "owner": "markup-carve",
                 "repo": "cakephp-carve",
@@ -2749,7 +2749,7 @@
                 "open_issues": 11,
                 "owner": "FriendsOfCake",
                 "repo": "crud",
-                "stars": 376,
+                "stars": 375,
                 "topics": [
                   "cakephp",
                   "cakephp-plugin",
@@ -3442,8 +3442,8 @@
                 "id": 27730883,
                 "language": "PHP",
                 "license": "NOASSERTION",
-                "last_commit": "2027-01-01T11:13:28Z",
-                "open_issues": 1,
+                "last_commit": "2027-01-02T16:35:25Z",
+                "open_issues": 2,
                 "owner": "cakephp",
                 "repo": "bake",
                 "stars": 112,
@@ -3934,8 +3934,8 @@
                 "id": 3420388,
                 "language": "PHP",
                 "license": "NOASSERTION",
-                "last_commit": "2027-01-01T10:45:14Z",
-                "open_issues": 87,
+                "last_commit": "2027-01-02T09:21:47Z",
+                "open_issues": 86,
                 "owner": "baserproject",
                 "repo": "basercms",
                 "stars": 192,
@@ -4159,7 +4159,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2027-01-01T17:44:29.404Z",
+    "last_updated": "2027-01-02T16:36:46.006Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of amazingly awesome CakePHP plugins, resources and shiny things. ",
